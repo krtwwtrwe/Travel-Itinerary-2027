@@ -1,0 +1,1 @@
+# Bangkok-Travel-Itinerary-2027
